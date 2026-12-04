@@ -4,8 +4,6 @@
 
 ⚖️ **Cofundador da [Sellenium Digital](https://selleniumdigital.com.br/)**, empresa que desenvolve o **[Lexxium](https://www.lexxium.com.br/)**, SaaS jurídico com **IA generativa**, e o **[Prelide](https://www.prelide.com.br/)**, serviço de geração de petições iniciais com IA.
 
-🤖 Trabalho com **desenvolvimento orientado por agentes de IA** (Claude Code) integrado ao Linear, com revisão automatizada, testes e CI/CD.
-
 🎓 **Graduado** em Análise e Desenvolvimento de Sistemas e Técnico em Informática para Internet pela **UFSM**.
 
 📍 **Santa Maria/RS - Brasil**
@@ -26,7 +24,8 @@
 **Stack:** Java • Spring Boot • Angular • TypeScript • PostgreSQL • Docker • REST APIs • BPMN • Git
 
 ### ⚖️ Cofundador e Desenvolvedor Full Stack | [Sellenium Digital](https://selleniumdigital.com.br/) (2026 – Atual)
-- Desenvolvimento dos produtos jurídicos com IA generativa (OpenAI) **[Lexxium](https://www.lexxium.com.br/)** e **[Prelide](https://www.prelide.com.br/)**, com CI/CD e releases automatizadas.
+- Desenvolvimento dos produtos jurídicos com IA generativa (OpenAI) **[Lexxium](https://www.lexxium.com.br/)** e **[Prelide](https://www.prelide.com.br/)**;
+- Fluxo de desenvolvimento orientado por **agentes de IA (Claude Code)** integrado ao Linear, com revisão automatizada, testes, CI/CD e releases automatizadas.
 
 **Stack:** NestJS • TypeScript • Prisma • PostgreSQL • React • OpenAI • GitHub Actions
 
