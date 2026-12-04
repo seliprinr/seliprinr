@@ -2,7 +2,7 @@
 
 💻 **Desenvolvedor Full Stack** no desenvolvimento das plataformas nacionais do **Ministério da Pesca e Aquicultura** (PNIP, PesqBrasil e Propesc), sistemas web de grande escala para o setor público construídos com **Java, Spring Boot, Angular, PostgreSQL e Docker**.
 
-⚖️ **Cofundador da [Sellenium Digital](https://www.selleniumdigital.com.br/)**, empresa que desenvolve o **[Lexxium](https://www.lexxium.com.br/)**, SaaS jurídico com **IA generativa**, e o **[Prelide](https://www.prelide.com.br/)**, serviço de geração de petições iniciais com IA.
+⚖️ **Cofundador da [Sellenium Digital](https://www.selleniumdigital.com.br/)**, empresa que desenvolve o **[Lexxium](https://www.lexxium.com.br/)**, SaaS jurídico com **IA generativa** e o **[Prelide](https://www.prelide.com.br/)**, serviço de geração de petições iniciais com IA.
 
 🎓 **Graduado** em Análise e Desenvolvimento de Sistemas e Técnico em Informática para Internet pela **UFSM**.
 
