@@ -32,9 +32,12 @@
 
 ## ⚙️ GitHub Stats
 
-![Seliprin GitHub stats](https://github-readme-stats.vercel.app/api?username=seliprinr&show_icons=true&theme=tokyonight)
+<p>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Seliprin GitHub stats" height="170" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Langs" height="170" />
+</p>
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=seliprinr&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seliprinr&layout=compact&theme=tokyonight)
 
 ---
 
