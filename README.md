@@ -2,7 +2,7 @@
 
 💻 **Desenvolvedor Full Stack** no desenvolvimento das plataformas nacionais do **Ministério da Pesca e Aquicultura** (PNIP, PesqBrasil e Propesc), sistemas web de grande escala para o setor público construídos com **Java, Spring Boot, Angular, PostgreSQL e Docker**.
 
-⚖️ **Cofundador da [Sellenium Digital](https://www.selleniumdigital.com.br/)**, empresa que desenvolve o **[Lexxium](https://www.lexxium.com.br/)**, SaaS jurídico com **IA generativa** e o **[Prelide](https://www.prelide.com.br/)**, serviço de geração de petições iniciais com IA.
+⚖️ **Cofundador da [Sellenium Digital](https://selleniumdigital.com.br/)**, empresa que desenvolve o **[Lexxium](https://www.lexxium.com.br/)**, SaaS jurídico com **IA generativa**, e o **[Prelide](https://www.prelide.com.br/)**, serviço de geração de petições iniciais com IA.
 
 🎓 **Graduado** em Análise e Desenvolvimento de Sistemas e Técnico em Informática para Internet pela **UFSM**.
 
@@ -12,8 +12,8 @@
 
 ## 💼 Experiência
 
-### 🏛️ Desenvolvedor Full Stack | LUMAC / UFSM – Ministério da Pesca e Aquicultura (2024 – Atual)
-- Desenvolvimento e evolução das plataformas nacionais **PNIP**, **PROPESC** e **PesqBrasil Monitoramento**;
+### 🏛️ Desenvolvedor Full Stack | [LUMAC / UFSM](https://lumac.ufsm.br/) – Ministério da Pesca e Aquicultura (2024 – Atual)
+- Desenvolvimento e evolução das plataformas nacionais **[PNIP](https://www.gov.br/mpa/pt-br/assuntos/noticias/mpa-lanca-plataforma-nacional-da-industria-do-pescado)**, **[PROPESC](https://www.gov.br/pt-br/apps/propesc)** e **[PesqBrasil Monitoramento](https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/monitoramento-da-aquicultura-e-da-pesca-1/pesqbrasil-monitoramento)**;
 - Back-end em **Java** com **Spring Boot**, criação e consumo de **APIs REST**;
 - Front-end em **Angular** com **TypeScript**;
 - Modelagem e otimização de bancos de dados **PostgreSQL**;
@@ -124,6 +124,8 @@
 ### 🎣 PNIP – Plataforma Nacional da Indústria do Pescado
 Atuação no desenvolvimento e evolução da plataforma utilizada pelo Ministério da Pesca e Aquicultura para gestão das certificações e habilitações de embarcações integradas à cadeia produtiva do pescado brasileiro. O sistema apoia processos relacionados à certificação higiênico-sanitária, acreditação de origem legal e conformidade de embarcações destinadas aos mercados nacional e internacional.
 
+🔗 **[Notícia de lançamento no gov.br](https://www.gov.br/mpa/pt-br/assuntos/noticias/mpa-lanca-plataforma-nacional-da-industria-do-pescado)** · Desenvolvido no **[LUMAC / UFSM](https://lumac.ufsm.br/)**
+
 **Stack:** Java • Spring Boot • Angular • TypeScript • PostgreSQL • Docker • REST APIs
 
 **Contribuições:**
@@ -138,6 +140,8 @@ Atuação no desenvolvimento e evolução da plataforma utilizada pelo Ministér
 ### 🐟 PROPESC – Programa Nacional de Regularização de Embarcações de Pesca
 Participação no desenvolvimento do sistema que apoia a execução do Programa Nacional de Regularização de Embarcações de Pesca, iniciativa voltada à atualização cadastral, vistoria e regularização das embarcações registradas no Registro Geral da Atividade Pesqueira (RGP). O sistema contribui para o fortalecimento do monitoramento, da sustentabilidade pesqueira e do acesso às políticas públicas do setor.
 
+🔗 **[Aplicativo PROPESC no gov.br](https://www.gov.br/pt-br/apps/propesc)** · Desenvolvido no **[LUMAC / UFSM](https://lumac.ufsm.br/)**
+
 **Stack:** Java • Spring Boot • Angular • TypeScript • PostgreSQL • Docker
 
 **Contribuições:**
@@ -151,6 +155,8 @@ Participação no desenvolvimento do sistema que apoia a execução do Programa 
 
 ### 🚢 PesqBrasil Monitoramento
 Atuação no desenvolvimento do sistema oficial do Ministério da Pesca e Aquicultura para monitoramento das cotas de captura e gestão sustentável dos recursos pesqueiros. A plataforma centraliza informações estratégicas para acompanhamento das atividades pesqueiras, apoiando a tomada de decisão e o controle de espécies submetidas a regimes de cotas em todo o território nacional.
+
+🔗 **[PesqBrasil Monitoramento no gov.br](https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/monitoramento-da-aquicultura-e-da-pesca-1/pesqbrasil-monitoramento)** · Desenvolvido no **[LUMAC / UFSM](https://lumac.ufsm.br/)**
 
 **Stack:** Java • Spring Boot • Angular • TypeScript • PostgreSQL • Docker
 
