@@ -1,8 +1,8 @@
 # 👋 Olá! Eu sou Rodrigo Seliprin
 
-💻 **Desenvolvedor Full Stack** com experiência em sistemas web de grande escala para o setor público e em produto SaaS com **IA generativa** em produção.
+💻 **Desenvolvedor Full Stack** no desenvolvimento das plataformas nacionais do **Ministério da Pesca e Aquicultura** (PNIP, PesqBrasil e Propesc), sistemas web de grande escala para o setor público construídos com **Java, Spring Boot, Angular, PostgreSQL e Docker**.
 
-⚖️ **Cofundador do Lexxium**, SaaS jurídico multi-escritório com IA generativa para análise de casos, geração de peças e extração de dados de documentos.
+⚖️ **Cofundador da [Sellenium Digital](https://selleniumdigital.com.br/)**, empresa que desenvolve o **[Lexxium](https://www.lexxium.com.br/)**, SaaS jurídico com **IA generativa**, e o **[Prelide](https://www.prelide.com.br/)**, serviço de geração de petições iniciais com IA.
 
 🤖 Trabalho com **desenvolvimento orientado por agentes de IA** (Claude Code) integrado ao Linear, com revisão automatizada, testes e CI/CD.
 
@@ -13,13 +13,22 @@
 ---
 
 ## 💼 Experiência
-- Cofundador e Desenvolvedor Full Stack no **Lexxium** (SaaS jurídico), com **NestJS, Prisma, React e PostgreSQL**;
-- Desenvolvimento das plataformas nacionais do **Ministério da Pesca e Aquicultura** (PNIP, PesqBrasil e Propesc) com **Java, Spring Boot e Angular**;
-- Automação de processos que reduziu em **até 90% o tempo de tramitação**;
-- Integração de **IA generativa (OpenAI)** em fluxos de produto: análise, geração e extração de dados de documentos;
-- Criação e consumo de APIs REST, webhooks e integrações com serviços externos;
-- Modelagem e otimização de bancos de dados relacionais;
-- CI/CD com **GitHub Actions** e releases automatizadas com **semantic-release**.
+
+### 🏛️ Desenvolvedor Full Stack | LUMAC / UFSM – Ministério da Pesca e Aquicultura (2024 – Atual)
+- Desenvolvimento e evolução das plataformas nacionais **PNIP**, **PROPESC** e **PesqBrasil Monitoramento**;
+- Back-end em **Java** com **Spring Boot**, criação e consumo de **APIs REST**;
+- Front-end em **Angular** com **TypeScript**;
+- Modelagem e otimização de bancos de dados **PostgreSQL**;
+- Ambientes conteinerizados com **Docker**;
+- Modelagem de processos com **BPMN** e automação que reduziu em **até 90% o tempo de tramitação**;
+- Integração entre módulos e sistemas governamentais, com foco em rastreabilidade, segurança e escalabilidade.
+
+**Stack:** Java • Spring Boot • Angular • TypeScript • PostgreSQL • Docker • REST APIs • BPMN • Git
+
+### ⚖️ Cofundador e Desenvolvedor Full Stack | [Sellenium Digital](https://selleniumdigital.com.br/) (2026 – Atual)
+- Desenvolvimento dos produtos jurídicos com IA generativa (OpenAI) **[Lexxium](https://www.lexxium.com.br/)** e **[Prelide](https://www.prelide.com.br/)**, com CI/CD e releases automatizadas.
+
+**Stack:** NestJS • TypeScript • Prisma • PostgreSQL • React • OpenAI • GitHub Actions
 
 ---
 
@@ -113,20 +122,6 @@
 
 ## 🏛️ Projetos em Destaque
 
-### ⚖️ Lexxium – SaaS Jurídico com IA Generativa
-Cofundador e desenvolvedor Full Stack, em equipe de 2 pessoas, de um SaaS jurídico multi-escritório composto por API, aplicação web e painel super-admin. O produto usa IA generativa para apoiar escritórios de advocacia desde a análise do caso até a geração da peça, com assinatura digital, integrações de comunicação e cobrança recorrente. Foram **18 versões lançadas (v1.18.0) nos 2 primeiros meses**.
-
-**Stack:** NestJS • TypeScript • Prisma • PostgreSQL • React 19 • Vite • Tailwind • TanStack Query • OpenAI • Vitest • GitHub Actions • Railway • Claude Code
-
-**Contribuições:**
-- Pipeline de IA generativa (OpenAI) para análise de caso a partir de relato e documentos, com processamento em segundo plano, versionamento, reanálise e aprovação;
-- Geração de peças jurídicas com regeneração por tópico e exportação em `.docx`;
-- Extração de dados de documentos por IA e geração de procurações e contratos de honorários com assinatura digital via ZapSign;
-- Integrações com WhatsApp (Gupshup), Google Agenda (OAuth por usuário) e cobrança recorrente via Asaas (trial, checkout, webhooks e controle de acesso por plano);
-- Fluxo de desenvolvimento com agentes de IA (Claude Code) integrado ao Linear: refinamento de cards, implementação em branch, revisão automatizada do diff, testes e release automatizada, com aprovação e merge humanos.
-
----
-
 ### 🎣 PNIP – Plataforma Nacional da Indústria do Pescado
 Atuação no desenvolvimento e evolução da plataforma utilizada pelo Ministério da Pesca e Aquicultura para gestão das certificações e habilitações de embarcações integradas à cadeia produtiva do pescado brasileiro. O sistema apoia processos relacionados à certificação higiênico-sanitária, acreditação de origem legal e conformidade de embarcações destinadas aos mercados nacional e internacional.
 
@@ -166,3 +161,26 @@ Atuação no desenvolvimento do sistema oficial do Ministério da Pesca e Aquicu
 - Integração com APIs e serviços externos;
 - Otimização de consultas e desempenho da aplicação;
 - Manutenção evolutiva e suporte às demandas de negócio.
+
+---
+
+### ⚖️ Lexxium – SaaS Jurídico com IA Generativa
+Cofundador e desenvolvedor Full Stack, em equipe de 2 pessoas, de um SaaS jurídico multi-escritório composto por API, aplicação web e painel super-admin. O produto usa IA generativa para apoiar escritórios de advocacia desde a análise do caso até a geração da peça, com assinatura digital, integrações de comunicação e cobrança recorrente. Foram **18 versões lançadas (v1.18.0) nos 2 primeiros meses**.
+
+🔗 **[lexxium.com.br](https://www.lexxium.com.br/)** · Desenvolvido pela **[Sellenium Digital](https://selleniumdigital.com.br/)**
+
+**Stack:** NestJS • TypeScript • Prisma • PostgreSQL • React 19 • Vite • Tailwind • TanStack Query • OpenAI • Vitest • GitHub Actions • Railway • Claude Code
+
+**Contribuições:**
+- Pipeline de IA generativa (OpenAI) para análise de caso a partir de relato e documentos, com processamento em segundo plano, versionamento, reanálise e aprovação;
+- Geração de peças jurídicas com regeneração por tópico e exportação em `.docx`;
+- Extração de dados de documentos por IA e geração de procurações e contratos de honorários com assinatura digital via ZapSign;
+- Integrações com WhatsApp (Gupshup), Google Agenda (OAuth por usuário) e cobrança recorrente via Asaas (trial, checkout, webhooks e controle de acesso por plano);
+- Fluxo de desenvolvimento com agentes de IA (Claude Code) integrado ao Linear: refinamento de cards, implementação em branch, revisão automatizada do diff, testes e release automatizada, com aprovação e merge humanos.
+
+---
+
+### 🧾 Prelide – Petições Iniciais com IA
+Serviço da [Sellenium Digital](https://selleniumdigital.com.br/), separado do Lexxium e voltado a advogados: o usuário descreve o caso e anexa documentos, a IA analisa o caso, aponta informações faltantes e gera a minuta da petição inicial em `.docx` para revisão do advogado.
+
+🔗 **[prelide.com.br](https://www.prelide.com.br/)** · Desenvolvido pela **[Sellenium Digital](https://selleniumdigital.com.br/)**
